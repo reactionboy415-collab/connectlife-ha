@@ -15,5 +15,5 @@ def create_api(
 ) -> ConnectLifeApi:
     """Create a ConnectLife API client for the configured backend."""
     if trir:
-        return TrirConnectLifeApi(username, password, test_server_url)  # type: ignore[arg-type]
+        return TrirConnectLifeApi(username, password)  # type: ignore[arg-type]
     return ConnectLifeApi(username, password, test_server_url)  # type: ignore[arg-type]
